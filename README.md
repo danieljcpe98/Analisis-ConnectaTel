@@ -1,8 +1,6 @@
 # Analisis-ConnectaTel
 Análisis y limpieza de la bases de datos de ConnectaTel
 
-📊 ConnectaTel - Análisis y segmentación de clientes
-
 La empresa ConnectaTel de Mexico busca comprender los hábitos de consumo de sus clientes para identificar oportunidades comerciales y orientar sus estrategias de marketing.
 
 🎯 Objetivo
